@@ -1,0 +1,431 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgba(58, 11, 5, 1);
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+.logo img{
+    height: 100px;
+}
+
+.logo{
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+.menu {
+    margin-right: 30px;
+    margin-top: 30px;
+    float: right;
+    left: 0;
+    height: 70px;
+    width: 70px;
+}
+
+header{
+    width: 100%;
+    z-index: 99;
+    position: fixed;
+}
+
+.sabor{
+    width: 100%;
+    height: 1500px;
+}
+
+#fundo{
+    padding: 0;
+    height: 1080px;
+    width: 100%;
+    background: url(HomemAranhaBanner\ \(1\)\ \(1\).png);
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    position: relative;
+    background-color: rgba(58, 11, 5, 1);
+    z-index: -1;
+    position: fixed;
+    }
+
+   #fundo {
+  animation: sumirNoScroll linear;
+  animation-timeline: scroll();
+  animation-range: 0px 500px; 
+  animation-fill-mode: forwards; 
+}
+
+@keyframes sumirNoScroll {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+#fundo2 {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 1080px;
+    background-color: rgba(23, 30, 48, 1);
+  opacity: 0;
+  animation: aparecerNoScroll linear;
+  animation-timeline: scroll();
+  animation-range: 1000px 1500px;
+  animation-fill-mode: forwards;
+}
+
+@keyframes aparecerNoScroll {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.main1{
+    padding-top: 100px;
+}
+
+.main2{
+    padding-top: 100px;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+
+.dino1{
+    background-color: rgba(58, 11, 5, 1);
+    width: 800px;
+    height: 800px;
+    border-radius: 40px;
+}
+
+.dino1 img{
+    margin-top: 5%;
+    margin-left: 5%;
+    width: 90%;
+}
+
+.parceria img{
+    margin-top: 100px;
+    width: 900px;
+}
+
+.garanta-ja1{
+    margin-top: 100px;
+    background-color: rgba(58, 11, 5, 1);
+    width: 300px;
+    text-align: center;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(23, 30, 48, 1);
+    border-radius: 40px;
+}
+
+.botao{
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+
+#fundo3 {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 1080px;
+    background-color: rgba(13, 13, 13, 1);
+ }
+
+ .dino2 img{
+    float: right;
+    margin-top: 5%;
+    margin-left: 5%;
+    width: 90%;
+}
+
+.dino2{
+    background-color: rgba(185, 180, 174, 1);
+    width: 800px;
+    height: 800px;
+    border-radius: 40px;
+}
+
+.garanta-ja2{
+    margin-top: 100px;
+    background-color: rgba(185, 180, 174, 1);
+    width: 300px;
+    text-align: center;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(13, 13, 13, 1);
+    border-radius: 40px;
+}
+
+#fundo4 {
+    padding: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    height: 1080px;
+    background-color: rgba(56, 93, 51, 1);
+ }
+
+ .dino3 img{
+    float: right;
+    margin-top: 5%;
+    margin-left: 5%;
+    width: 90%;
+}
+
+.dino3{
+    background-color: rgba(134, 56, 250, 1);
+    width: 800px;
+    height: 800px;
+    border-radius: 40px;
+}
+
+.garanta-ja3{
+    margin-top: 100px;
+    background-color: rgba(134, 56, 250, 1);
+    width: 300px;
+    text-align: center;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(56, 93, 51, 1);
+    border-radius: 40px;
+}
+
+.rodape {
+  background-color: rgba(58, 11, 5, 1);
+  color: white;
+  padding: 60px 0 20px;
+}
+
+.rodape-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.rodape-grade {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.rodape-logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.rodape-logo span {
+  color: white;
+}
+
+.rodape-texto {
+  font-size: 14px;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.rodape-secao {
+  display: flex;
+  flex-direction: column;
+}
+
+.rodape-titulo {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.rodape-links {
+  list-style: none;
+}
+
+.rodape-links li {
+  margin-bottom: 10px;
+}
+
+.rodape-links li a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.rodape-links li a:hover {
+  color: rgba(23, 30, 48, 1);
+}
+
+.rodape-contato {
+  list-style: none;
+}
+
+.rodape-contato li {
+  font-size: 14px;
+  color: white;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rodape-contato i {
+  color: white;
+  width: 16px;
+}
+
+.rodape-redes-sociais {
+  display: flex;
+  gap: 15px;
+}
+
+.rodape-redes-sociais a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: rgba(58, 11, 5, 1);
+  color: white;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.rodape-redes-sociais a:hover {
+  background-color: rgba(58, 11, 5, 1);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.rodape-pagamentos {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rodape-pagamentos span {
+  font-size: 13px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(58, 11, 5, 1);
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.rodape-pagamentos i {
+  color: white;
+}
+
+.rodape-inferior {
+  padding-top: 20px;
+  border-top: 1px solid white;
+  text-align: center;
+}
+
+.rodape-inferior p {
+  font-size: 13px;
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .rodape-grade {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .rodape-grade {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .rodape {
+    padding: 40px 0 20px;
+  }
+}
+
+.icone-fechar { 
+    display: none; 
+}
+
+.icone-fechar img {
+    height: 70px;
+}
+.icone-abrir {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.icone-abrir img {
+    height: 70px;
+}
+
+.menu-lateral {
+  position: fixed;
+  top: 0;
+  right: -500px;
+  width: 500px;
+  height: 100vh;
+  background-color: rgba(23, 30, 48, 1);
+  color: #fff;
+  transition: right 0.4s ease;
+  z-index: 20;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.menu-lateral nav a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin: 20px 0;
+  font-size: 18px;
+}
+
+.menu-lateral .icone-fechar {
+  display: block;
+  font-size: 32px;
+  text-align: right;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+#menu:checked ~ .menu-lateral {
+  right: 0;
+}
+
+#menu:checked ~ .icone-abrir {
+  display: none;
+}
